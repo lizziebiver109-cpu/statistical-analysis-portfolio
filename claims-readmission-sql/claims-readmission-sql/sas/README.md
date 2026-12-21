@@ -1,12 +1,10 @@
 # SAS replication
 
-This folder reproduces the cohort construction and the GEE model from the main report using SAS (PROC IMPORT, PROC SQL, DATA steps, PROC GENMOD). The goal is to check that two tools give the same answer.
+This folder reproduces the cohort construction and the GEE model from the main report using SAS (PROC IMPORT, PROC SQL, DATA steps, PROC GENMOD), and checks that SAS and R give the same answer.
 
-## How to run
-
-1. Download the DE-SynPUF Sample 1 files listed in the main README into a folder
-2. Open `readmission.sas` and set `rawdir` at the top to that folder
-3. Run the whole program and check the log for errors
+- [`readmission_report.md`](readmission_report.md): the full report, with each step's purpose, SAS code, and output
+- `readmission_report.Rmd`: the source, knitted with R Markdown and the SASmarkdown package (requires a local SAS installation)
+- `readmission.sas`: the same program as a single SAS script, runnable without R
 
 ## Results: R compared with SAS
 
@@ -33,8 +31,7 @@ The two programs agree to two decimal places for every estimate.
 
 ## Notes
 
+- The data are CMS DE-SynPUF Sample 1, which are synthetic and do not describe real beneficiaries. They are not included in this repository.
 - The 37,757 index stays come from 27,867 beneficiaries (up to 10 stays each). The model uses PROC GENMOD with an exchangeable working correlation (estimated at 0.048), clustered by beneficiary.
 - Small differences in the third decimal are expected, because R and SAS compute GEE standard errors slightly differently.
-- Dates are stored as numbers like 20090315 in the source files and converted with INPUT and YYMMDD8.
-- The next-admission step uses a DATA step merge with an offset copy of the data, which is the SAS equivalent of the SQL LEAD function.
 - This version does not include the machine learning comparison, which is in the R report.
