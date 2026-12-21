@@ -8,7 +8,7 @@ Statistical analysis and data management scripts in R, SAS, and SQL for epidemio
 
 - [`r-projects/`](./r-projects): R analyses of brain structure, depressive symptoms, and conversion to cognitive impairment in OASIS-3 and HABS-HD (survival analysis, longitudinal modeling, sensitivity analyses).
 - [`sas-longitudinal-survival/`](./sas-longitudinal-survival): SAS workflows for longitudinal data analysis and survival modeling from biostatistics coursework (GEE, mixed models, Kaplan-Meier, Cox models, parametric and discrete-time survival).
-- [`claims-readmission-sql/`](./claims-readmission-sql): 30-day readmission analysis of CMS synthetic Medicare claims. SQL (DuckDB) builds the cohort and outcome with window functions, R fits a GEE logistic regression, and a person-level train/test split compares logistic regression with random forests. Includes data quality checks, a data dictionary, and documented analytic decisions. A SAS version is planned. Tools: SQL, R (tidyverse, geepack, ranger, pROC), Quarto.
+- [`claims-readmission-sql/`](./claims-readmission-sql): 30-day readmission analysis of CMS synthetic Medicare claims. SQL (DuckDB) builds the cohort and outcome with window functions, R fits a GEE logistic regression, and a person-level train/test split compares logistic regression with random forests. Includes data quality checks, a data dictionary, and documented analytic decisions. Replicated in SAS and reproduced results using RmD and Quarto. 
 
 ## License
 
