@@ -1,0 +1,25 @@
+# R working files
+.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+renv/
+
+# Data (never upload study data)
+data/
+*.csv
+*.xlsx
+*.xls
+*.sas7bdat
+*.xpt
+*.sav
+*.dta
+*.rds
+*.rda
+*.duckdb
+
+# Output files that can contain data
+*.log
+*.lst
+README.html
