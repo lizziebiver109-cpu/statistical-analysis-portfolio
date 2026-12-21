@@ -1,0 +1,7 @@
+data/
+*.duckdb
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+README.html
